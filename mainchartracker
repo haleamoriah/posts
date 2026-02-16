@@ -1,0 +1,142 @@
+/* IMPORT FONTS */
+@import url('https://fonts.googleapis.com/css?family=Cormorant+Infant:300,300i,400,400i,500,500i,600,600i,700,700i|Playfair+Display:400,400i,700,700i,900,900i|Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i');
+
+/* MAIN WRAPPER */
+.felixpost {
+  width: 516px;
+  background: #202020;
+  margin: 0 auto;
+}
+
+/* HEADER */
+.liathehead {
+  height: 172px;
+  width: 516px;
+  background: url(https://f2.toyhou.se/file/f2-toyhou-se/images/112146943_ZaQPwvc2PPynELd.png) #101010;
+  background-position: center left;
+  background-repeat: no-repeat;
+  display: table-cell;
+  position: relative;
+  border: #101010 solid;
+  border-width: 15px 0;
+  vertical-align: middle;
+  text-align: right;
+}
+
+.liathehead section {
+  position: relative;
+  right: 35px;
+  font: 16px roboto;
+  line-height: 13px;
+}
+
+.liathehead section span {
+  position: relative;
+  right: 80px;
+  letter-spacing: 5px;
+  color: #FFF5EE;
+  font: 16px roboto;
+}
+
+.liathehead section span i {
+  font-style: normal;
+  font-weight: 500;
+}
+
+.liathehead section span:last-of-type {
+  right: 30px;
+}
+
+.liathehead section b {
+  font: 40px 'Playfair Display';
+  font-style: italic;
+  font-weight: 900;
+  line-height: 21px;
+  color: #202020;
+}
+
+/* CONTENT AREA */
+.felix_content {
+  padding: 15px 35px 35px;
+}
+
+/* SIDEBAR */
+.felixpost_side {
+  font: 9px roboto;
+  text-transform: uppercase;
+  color: #e3e3e3;
+  vertical-align: top;
+  width: 100px;
+  border-right: 1px solid #383838;
+  padding: 10px 0;
+  text-align: right;
+}
+
+.felixpost_side a {
+  color: #e5e5e5;
+  text-decoration: none;
+}
+
+.felixpost_side img {
+  width: 40px;
+  height: 40px;
+  padding: 3px;
+  border: 1px solid #383838;
+  margin: 0 0 10px;
+  border-right: none;
+}
+
+.felix_siden {
+  border-bottom: 1px solid #383838;
+  padding: 7px 10px;
+  text-align: right;
+}
+
+/* POST BODY */
+.felixpostconttd {
+  text-align: justify;
+  font: 11px roboto;
+  line-height: 18px;
+  color: #f0f0f0;
+}
+
+.felixpostconttd h1,
+.felixpostconttd h2 {
+  border-bottom: 1px solid #383838;
+  margin: 0;
+  padding: 0 10px 10px;
+  font: 9px roboto;
+  text-transform: uppercase;
+  color: #f0f0f0;
+}
+
+.felixpostconttd p {
+  margin: 20px;
+}
+
+.felixpostconttd p b {
+  font: 14px 'Cormorant Infant';
+  font-style: italic;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+/* FOOTER */
+.felix_bottom {
+  color: #303030;
+  font: 13px roboto;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin: 20px 0 0;
+  background: #101010;
+  padding: 15px;
+  text-align: right;
+  font-weight: 400;
+}
+
+/* CREDITS */
+.vondcredits {
+  font: 9px roboto;
+  margin-top: 5px;
+  text-align: center;
+}
